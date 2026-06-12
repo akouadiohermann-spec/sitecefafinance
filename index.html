@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CEFA Finance — Cabinet d'Études Financières et d'Audit | Abidjan</title>
+<meta name="description" content="CEFA Finance accompagne les PME/PMI et grandes entreprises dans la recherche de financements en Côte d'Ivoire. Cabinet d'études financières et d'audit à Abidjan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="toast-container"></div>
+
+<!-- ── MOBILE NAV ── -->
+<div id="mobile-nav">
+  <div class="mobile-nav-header">
+    <div style="display:flex;align-items:center;gap:10px">
+      <div class="logo-mark"><span>CF</span></div>
+      <span style="font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#fff">CEFA Finance</span>
+    </div>
+    <button class="mobile-nav-close" onclick="closeMobileNav()">✕</button>
+  </div>
+  <nav class="mobile-nav-links">
+    <a class="mobile-nav-link active" href="index.html">Accueil</a>
+    <a class="mobile-nav-link" href="services.html">Services</a>
+    <a class="mobile-nav-link" href="a-propos.html">À Propos</a>
+    <a class="mobile-nav-link" href="contact.html">Contact</a>
+  </nav>
+  <div class="mobile-nav-actions">
+    <a href="tel:+2250022490118" class="btn-gold" style="justify-content:center">📞 22 49 01 18</a>
+    <a href="contact.html" class="btn-outline-white" style="justify-content:center">📋 Soumettre un dossier</a>
+  </div>
+</div>
+
+<!-- ── HEADER ── -->
+<header id="header">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark"><span>CF</span></div>
+      <div class="logo-text">
+        <span class="logo-name">CEFA Finance</span>
+        <span class="logo-sub">Cabinet d'Études Financières &amp; d'Audit</span>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a class="nav-link active" href="index.html">Accueil</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="a-propos.html">À Propos</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="tel:+2250022490118" class="nav-cta" style="background:transparent;color:var(--navy);border:1.5px solid var(--border2);border-radius:50px;font-size:13px;font-weight:600;padding:9px 18px;display:flex;align-items:center;gap:7px">📞 22 49 01 18</a>
+      <a href="contact.html" class="nav-cta-gold">📋 Soumettre un dossier</a>
+    </div>
+    <button class="nav-burger" onclick="openMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-bg-glow"></div>
+  <div class="hero-bg-glow2"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-eyebrow"><div class="eyebrow-dot"></div>N°1 du conseil en financement en Côte d'Ivoire</div>
+      <h1 class="hero-title">
+        Votre <em>financement</em><br>
+        commence par<br>
+        <span class="underline-gold">l'expertise</span>
+      </h1>
+      <p class="hero-sub">
+        CEFA Finance accompagne les PME/PMI et grandes entreprises dans la recherche, la structuration et l'obtention de financements adaptés à leurs projets de croissance.
+      </p>
+      <div class="hero-ctas">
+        <a href="contact.html" class="btn-gold">📋 Déposer mon dossier</a>
+        <a href="services.html" class="btn-outline-white">🔍 Nos services</a>
+      </div>
+      <div class="hero-metrics">
+        <div class="hero-metric">
+          <div class="metric-num"><span data-count="500" data-suffix="+">0+</span></div>
+          <div class="metric-lbl">Dossiers financés</div>
+        </div>
+        <div class="hero-metric">
+          <div class="metric-num"><span data-count="15" data-suffix=" Mds">0</span></div>
+          <div class="metric-lbl">FCFA mobilisés</div>
+        </div>
+        <div class="hero-metric">
+          <div class="metric-num"><span data-count="7" data-suffix=" ans">0</span></div>
+          <div class="metric-lbl">D'expérience</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick request card -->
+    <div class="hero-contact-card">
+      <h3 class="hcc-title">Étude rapide gratuite</h3>
+      <p class="hcc-sub">Recevez une réponse de faisabilité en 24h</p>
+      <div class="hcc-field">
+        <label class="hcc-label">Votre nom *</label>
+        <input class="hcc-input" id="hcc-name" placeholder="Prénom et Nom">
+      </div>
+      <div class="hcc-field">
+        <label class="hcc-label">Téléphone *</label>
+        <input class="hcc-input" id="hcc-phone" placeholder="+225 …">
+      </div>
+      <div class="hcc-field">
+        <label class="hcc-label">Type de financement</label>
+        <select class="hcc-select" id="hcc-type">
+          <option>Crédit bancaire</option>
+          <option>Levée de fonds</option>
+          <option>Subvention / Appui</option>
+          <option>Garantie bancaire</option>
+          <option>Leasing / LOA</option>
+          <option>Autre</option>
+        </select>
+      </div>
+      <div class="hcc-field">
+        <label class="hcc-label">Montant recherché (FCFA)</label>
+        <input class="hcc-input" id="hcc-montant" placeholder="Ex : 50 000 000" type="text">
+      </div>
+      <button class="hcc-btn" onclick="sendQuickRequest()">📩 Envoyer ma demande</button>
+      <p style="font-size:11px;color:var(--text3);text-align:center;margin-top:12px">Réponse garantie sous 24h ouvrées. Étude préliminaire gratuite.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRUST BAR ── -->
+<div id="trust">
+  <div class="trust-inner">
+    <div class="trust-item"><span class="trust-icon">🏆</span><div class="trust-text"><div class="trust-title">Cabinet agréé</div><div class="trust-sub">Côte d'Ivoire</div></div></div>
+    <div class="trust-divider"></div>
+    <div class="trust-item"><span class="trust-icon">🔐</span><div class="trust-text"><div class="trust-title">Confidentialité totale</div><div class="trust-sub">Dossiers sécurisés</div></div></div>
+    <div class="trust-divider"></div>
+    <div class="trust-item"><span class="trust-icon">⚡</span><div class="trust-text"><div class="trust-title">Réponse sous 24h</div><div class="trust-sub">Étude de faisabilité</div></div></div>
+    <div class="trust-divider"></div>
+    <div class="trust-item"><span class="trust-icon">🤝</span><div class="trust-text"><div class="trust-title">Réseau bancaire</div><div class="trust-sub">20+ partenaires</div></div></div>
+    <div class="trust-divider"></div>
+    <div class="trust-item"><span class="trust-icon">📊</span><div class="trust-text"><div class="trust-title">Taux de succès</div><div class="trust-sub">85% des dossiers</div></div></div>
+  </div>
+</div>
+
+<!-- ── SERVICES VEDETTES ── -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-header-flex">
+      <div>
+        <div class="section-tag">Nos expertises</div>
+        <h2 class="section-title">Des solutions financières<br>sur mesure</h2>
+        <p class="section-sub" style="max-width:480px">De l'analyse à l'obtention des fonds, nous structurons chaque projet pour maximiser vos chances de succès.</p>
+      </div>
+      <a href="services.html" class="see-all">Voir tous les services →</a>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" style="animation-delay:.05s">
+        <div class="service-icon">🏦</div>
+        <h3 class="service-title">Recherche de financement</h3>
+        <p class="service-desc">Identification et montage des dossiers de crédit auprès des banques, institutions financières et organismes de développement.</p>
+        <a href="services.html" class="service-link">En savoir plus →</a>
+      </div>
+      <div class="service-card" style="animation-delay:.10s">
+        <div class="service-icon">📊</div>
+        <h3 class="service-title">Études financières &amp; audit</h3>
+        <p class="service-desc">Diagnostic financier, analyse de rentabilité, business plans et études de faisabilité pour convaincre investisseurs et banquiers.</p>
+        <a href="services.html" class="service-link">En savoir plus →</a>
+      </div>
+      <div class="service-card" style="animation-delay:.15s">
+        <div class="service-icon">🎯</div>
+        <h3 class="service-title">Levée de fonds</h3>
+        <p class="service-desc">Structuration d'opérations de capital-investissement, introduction auprès des fonds d'investissement et family offices actifs en CI.</p>
+        <a href="services.html" class="service-link">En savoir plus →</a>
+      </div>
+      <div class="service-card" style="animation-delay:.20s">
+        <div class="service-icon">🛡️</div>
+        <h3 class="service-title">Garantie &amp; caution</h3>
+        <p class="service-desc">Accès aux fonds de garantie nationaux et régionaux (FAFCI, FAGACE, FSG, GARI) pour sécuriser vos emprunts.</p>
+        <a href="services.html" class="service-link">En savoir plus →</a>
+      </div>
+      <div class="service-card" style="animation-delay:.25s">
+        <div class="service-icon">🌱</div>
+        <h3 class="service-title">Subventions &amp; appuis</h3>
+        <p class="service-desc">Veille et montage des dossiers de subventions publiques, appuis techniques et programmes d'aide aux PME ivoiriennes.</p>
+        <a href="services.html" class="service-link">En savoir plus →</a>
+      </div>
+      <div class="service-card" style="animation-delay:.30s">
+        <div class="service-icon">📋</div>
+        <h3 class="service-title">Conseil en gestion</h3>
+        <p class="service-desc">Restructuration financière, optimisation fiscale, mise en place de contrôle de gestion et tableaux de bord pour PME en croissance.</p>
+        <a href="services.html" class="service-link">En savoir plus →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROCESSUS ── -->
+<section class="section" id="process">
+  <div class="section-inner">
+    <div class="section-header" style="text-align:center">
+      <div class="section-tag">Comment ça marche</div>
+      <h2 class="section-title" style="color:#fff">De votre projet<br>aux fonds en 4 étapes</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,0.55);max-width:480px;margin:12px auto 0">Un accompagnement structuré pour maximiser vos chances d'obtention du financement</p>
+    </div>
+    <div class="process-grid" style="margin-top:52px">
+      <div class="process-step">
+        <div class="process-num">01</div>
+        <h3 class="process-title">Analyse du projet</h3>
+        <p class="process-desc">Étude préliminaire gratuite de votre projet, de votre situation financière et de vos besoins en financement.</p>
+        <span class="process-arrow">→</span>
+      </div>
+      <div class="process-step">
+        <div class="process-num">02</div>
+        <h3 class="process-title">Montage du dossier</h3>
+        <p class="process-desc">Élaboration du business plan, des études financières et préparation d'un dossier solide adapté aux exigences des financeurs.</p>
+        <span class="process-arrow">→</span>
+      </div>
+      <div class="process-step">
+        <div class="process-num">03</div>
+        <h3 class="process-title">Présentation &amp; négociation</h3>
+        <p class="process-desc">Introduction auprès de nos partenaires financiers et négociation des conditions optimales pour votre entreprise.</p>
+        <span class="process-arrow">→</span>
+      </div>
+      <div class="process-step">
+        <div class="process-num">04</div>
+        <h3 class="process-title">Obtention des fonds</h3>
+        <p class="process-desc">Suivi jusqu'au déblocage effectif des fonds et accompagnement post-financement pour assurer le succès de votre projet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SECTEURS ── -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">Secteurs d'intervention</div>
+      <h2 class="section-title">Nous intervenons dans<br>tous les secteurs</h2>
+      <p class="section-sub">Notre expertise couvre l'ensemble du tissu économique ivoirien et de la sous-région UEMOA.</p>
+    </div>
+    <div class="sectors-grid">
+      <div class="sector-card"><span class="sector-icon">🏗️</span><div><div class="sector-name">BTP &amp; Immobilier</div><div class="sector-count">Projets de construction &amp; promotion</div></div></div>
+      <div class="sector-card"><span class="sector-icon">🌾</span><div><div class="sector-name">Agro-industrie</div><div class="sector-count">Transformation &amp; exportation</div></div></div>
+      <div class="sector-card"><span class="sector-icon">🚚</span><div><div class="sector-name">Transport &amp; Logistique</div><div class="sector-count">Flotte &amp; infrastructure</div></div></div>
+      <div class="sector-card"><span class="sector-icon">💻</span><div><div class="sector-name">Tech &amp; Innovation</div><div class="sector-count">Startups &amp; scale-ups</div></div></div>
+      <div class="sector-card"><span class="sector-icon">🏥</span><div><div class="sector-name">Santé</div><div class="sector-count">Cliniques &amp; pharmacies</div></div></div>
+      <div class="sector-card"><span class="sector-icon">🎓</span><div><div class="sector-name">Éducation</div><div class="sector-count">Écoles &amp; universités privées</div></div></div>
+      <div class="sector-card"><span class="sector-icon">🛒</span><div><div class="sector-name">Commerce &amp; Distribution</div><div class="sector-count">GMS &amp; import-export</div></div></div>
+      <div class="sector-card"><span class="sector-icon">⚡</span><div><div class="sector-name">Énergie</div><div class="sector-count">Solaire &amp; énergies renouvelables</div></div></div>
+      <div class="sector-card"><span class="sector-icon">🏨</span><div><div class="sector-name">Hôtellerie &amp; Tourisme</div><div class="sector-count">Hôtels &amp; restauration</div></div></div>
+      <div class="sector-card"><span class="sector-icon">🏭</span><div><div class="sector-name">Industrie &amp; Manufacturing</div><div class="sector-count">Usines &amp; équipements</div></div></div>
+      <div class="sector-card"><span class="sector-icon">🌊</span><div><div class="sector-name">Pêche &amp; Aquaculture</div><div class="sector-count">Ressources halieutiques</div></div></div>
+      <div class="sector-card"><span class="sector-icon">📡</span><div><div class="sector-name">Télécommunications</div><div class="sector-count">Réseaux &amp; services numériques</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SIMULATEUR ── -->
+<section class="section" id="simulator">
+  <div class="section-inner">
+    <div class="section-header" style="text-align:center">
+      <div class="section-tag">Outil gratuit</div>
+      <h2 class="section-title">Simulez votre financement</h2>
+      <p class="section-sub" style="max-width:480px;margin:12px auto 0">Obtenez une estimation rapide de votre projet de financement. Simulation indicative, sans engagement.</p>
+    </div>
+    <div class="simulator-card">
+      <div class="sim-grid">
+        <div>
+          <div class="sim-field">
+            <label class="sim-label">Type de financement</label>
+            <select class="sim-select" id="sim-type">
+              <option value="credit">Crédit bancaire</option>
+              <option value="subvention">Subvention / Appui</option>
+              <option value="garantie">Fonds de garantie</option>
+            </select>
+          </div>
+          <div class="sim-field">
+            <label class="sim-label">Montant du projet (FCFA)</label>
+            <input class="sim-input" id="sim-montant" type="number" placeholder="Ex: 50000000" min="1000000">
+          </div>
+          <div class="sim-field" id="sim-duree-wrap">
+            <label class="sim-label">Durée de remboursement (mois)</label>
+            <select class="sim-select" id="sim-duree">
+              <option value="12">12 mois (1 an)</option>
+              <option value="24">24 mois (2 ans)</option>
+              <option value="36" selected>36 mois (3 ans)</option>
+              <option value="48">48 mois (4 ans)</option>
+              <option value="60">60 mois (5 ans)</option>
+              <option value="84">84 mois (7 ans)</option>
+              <option value="120">120 mois (10 ans)</option>
+            </select>
+          </div>
+          <button class="hcc-btn" onclick="runSimulator()" style="margin-top:8px;background:var(--navy)">
+            ⚡ Calculer
+          </button>
+        </div>
+        <div class="sim-result">
+          <div class="sim-result-label" id="sim-result-label">Résultat</div>
+          <div class="sim-result-amount" id="sim-result-amount">— FCFA</div>
+          <div class="sim-result-note" id="sim-result-note">Entrez un montant et lancez le calcul</div>
+          <a href="contact.html" class="sim-btn" style="display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none">
+            📋 Étude précise gratuite
+          </a>
+          <p class="sim-disclaimer">Simulation indicative uniquement. Contactez-nous pour une analyse personnalisée de votre dossier.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── STATS ── -->
+<section id="stats">
+  <div class="section-inner">
+    <div class="stats-grid">
+      <div class="stat-block">
+        <div class="stat-num"><span data-count="500" data-suffix="+">0+</span></div>
+        <div class="stat-lbl">Dossiers financés</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-num"><span data-count="85" data-suffix="%">0%</span></div>
+        <div class="stat-lbl">Taux de succès</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-num"><span data-count="20" data-suffix="+">0+</span></div>
+        <div class="stat-lbl">Partenaires financiers</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-num"><span data-count="7" data-suffix=" ans">0</span></div>
+        <div class="stat-lbl">D'expertise</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TÉMOIGNAGES ── -->
+<section class="section" id="testimonials">
+  <div class="section-inner">
+    <div class="section-header" style="text-align:center">
+      <div class="section-tag">Témoignages</div>
+      <h2 class="section-title">Ils ont réalisé<br>leurs projets avec nous</h2>
+      <p class="section-sub" style="max-width:480px;margin:12px auto 0">Des entrepreneurs et dirigeants qui ont fait confiance à CEFA Finance</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"CEFA Finance nous a permis d'obtenir un crédit de 200 millions FCFA pour notre unité de transformation de noix de cajou. Dossier monté en 3 semaines, déblocage en 6 semaines. Du jamais vu !"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">KD</div>
+          <div>
+            <div class="testi-name">Kouassi Diby</div>
+            <div class="testi-role">Directeur Général</div>
+            <div class="testi-company">AgroTrans CI — Yamoussoukro</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"En 7 ans de tentatives auprès des banques, je n'avais jamais réussi à financer mon projet immobilier. CEFA Finance a restructuré mon dossier et j'ai eu mon accord en moins de 2 mois."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#D4A843,#0B1F3A)">AN</div>
+          <div>
+            <div class="testi-name">Adjoua Nathalie</div>
+            <div class="testi-role">Promotrice immobilière</div>
+            <div class="testi-company">Résidence Bonoumin — Cocody</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Le cabinet nous a accompagnés pour une levée de fonds de 500 millions auprès d'un fonds régional. Expertise financière au top, disponibilité exemplaire. Je recommande sans hésitation."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#1E6FD9,#0B1F3A)">OT</div>
+          <div>
+            <div class="testi-name">Ouattara Tiécoura</div>
+            <div class="testi-role">PDG</div>
+            <div class="testi-company">OT Tech Solutions — Plateau</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section class="section" style="background:var(--bg2)">
+  <div class="section-inner">
+    <div class="section-header" style="text-align:center">
+      <div class="section-tag">Questions fréquentes</div>
+      <h2 class="section-title">Tout ce que vous devez<br>savoir sur nos services</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q-text">Quels types d'entreprises accompagnez-vous ?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner">Nous accompagnons aussi bien les startups en phase de démarrage que les PME/PMI en croissance et les grandes entreprises souhaitant financer des projets d'expansion. Nous intervenons dans tous les secteurs économiques en Côte d'Ivoire et dans la sous-région UEMOA.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q-text">Combien coûte votre accompagnement ?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner">L'étude préliminaire de faisabilité est entièrement gratuite. Nos honoraires sont ensuite calculés en fonction de la complexité du dossier et du montant à financer. Nous travaillons généralement sur une base de success fees (commission sur résultat), ce qui aligne nos intérêts avec les vôtres.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q-text">Quel est le montant minimum de financement traité ?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner">Nous traitons des dossiers à partir de 5 millions de FCFA pour les PME jusqu'à plusieurs milliards pour les grandes entreprises. Il n'y a pas de plafond maximum — nous avons l'expérience des grands projets industriels et d'infrastructure.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q-text">Combien de temps faut-il pour obtenir un financement ?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner">Les délais varient selon le type de financement. Pour un crédit bancaire classique, comptez en moyenne 4 à 8 semaines après la remise d'un dossier complet. Pour une levée de fonds ou un financement auprès d'organismes de développement, le délai peut être de 3 à 6 mois. Notre expertise nous permet de raccourcir significativement ces délais grâce à notre réseau de partenaires.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q-text">Quels documents faut-il fournir pour déposer un dossier ?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner">Pour une première analyse, nous avons besoin des 3 derniers bilans comptables, d'une présentation du projet, et d'un état des dettes en cours. Pour le dossier complet, nos équipes vous guident étape par étape dans la constitution des pièces nécessaires. N'hésitez pas à nous contacter même si votre comptabilité n'est pas à jour — nous pouvons vous aider à régulariser.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q-text">Intervenez-vous en dehors d'Abidjan ?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, nous intervenons dans toute la Côte d'Ivoire (Yamoussoukro, Bouaké, San Pedro, Man, Abengourou…) ainsi que dans les pays de l'UEMOA (Sénégal, Mali, Burkina Faso, etc.). Nos consultations peuvent également se faire par téléphone ou visioconférence.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<div id="cta-banner">
+  <div class="cta-inner">
+    <div>
+      <h2 class="cta-title">Votre projet mérite<br>le meilleur financement</h2>
+      <p class="cta-sub">Consultation gratuite. Réponse sous 24h. Aucun engagement.</p>
+    </div>
+    <div class="cta-actions">
+      <a href="contact.html" class="btn-primary">📋 Soumettre mon dossier</a>
+      <a href="tel:+2250022490118" class="btn-secondary">📞 22 49 01 18</a>
+    </div>
+  </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-name">CEFA Finance</div>
+        <div class="footer-brand-sub">Cabinet d'Études Financières et d'Audit</div>
+        <p class="footer-brand-desc">Votre partenaire de confiance pour le financement des PME/PMI et grandes entreprises en Côte d'Ivoire et dans l'UEMOA depuis 2018.</p>
+        <div style="margin-top:20px">
+          <span class="footer-badge">🇨🇮 Abidjan, Côte d'Ivoire</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html">Accueil</a>
+          <a href="services.html">Services</a>
+          <a href="a-propos.html">À Propos</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Nos services</h4>
+        <div class="footer-links">
+          <a href="services.html">Recherche de financement</a>
+          <a href="services.html">Études financières</a>
+          <a href="services.html">Levée de fonds</a>
+          <a href="services.html">Garantie bancaire</a>
+          <a href="services.html">Subventions PME</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><span>📍</span><span>Cocody Riviera Bonoumin,<br>Cité Presse, Immeuble Kane<br>2ème étage, Abidjan</span></div>
+        <div class="footer-contact-item"><span>📞</span><a href="tel:+2250022490118">22 49 01 18</a></div>
+        <div class="footer-contact-item"><span>📧</span><a href="mailto:cefa.finance2018@gmail.com">cefa.finance2018@gmail.com</a></div>
+        <div class="footer-contact-item"><span>⏰</span><span>Lun–Ven : 8h–18h<br>Sam : 9h–13h</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CEFA Finance. Tous droits réservés. 🇨🇮 Fait avec expertise à Abidjan</span>
+      <span>Cabinet d'Études Financières et d'Audit — Agrément CI</span>
+    </div>
+  </div>
+</footer>
+
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script src="js/app.js"></script>
+</body>
+</html>

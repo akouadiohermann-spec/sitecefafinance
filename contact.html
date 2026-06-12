@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — CEFA Finance | Déposer un Dossier de Financement</title>
+<meta name="description" content="Contactez CEFA Finance pour votre dossier de financement. Cabinet d'études financières à Cocody Riviera Bonoumin, Abidjan. Réponse sous 24h.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="toast-container"></div>
+
+<div id="mobile-nav">
+  <div class="mobile-nav-header">
+    <div style="display:flex;align-items:center;gap:10px">
+      <div class="logo-mark"><span>CF</span></div>
+      <span style="font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#fff">CEFA Finance</span>
+    </div>
+    <button class="mobile-nav-close" onclick="closeMobileNav()">✕</button>
+  </div>
+  <nav class="mobile-nav-links">
+    <a class="mobile-nav-link" href="index.html">Accueil</a>
+    <a class="mobile-nav-link" href="services.html">Services</a>
+    <a class="mobile-nav-link" href="a-propos.html">À Propos</a>
+    <a class="mobile-nav-link active" href="contact.html">Contact</a>
+  </nav>
+  <div class="mobile-nav-actions">
+    <a href="tel:+2250022490118" class="btn-gold" style="justify-content:center">📞 22 49 01 18</a>
+    <a href="contact.html" class="btn-outline-white" style="justify-content:center">📋 Soumettre un dossier</a>
+  </div>
+</div>
+
+<header id="header">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark"><span>CF</span></div>
+      <div class="logo-text">
+        <span class="logo-name">CEFA Finance</span>
+        <span class="logo-sub">Cabinet d'Études Financières &amp; d'Audit</span>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a class="nav-link" href="index.html">Accueil</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="a-propos.html">À Propos</a>
+      <a class="nav-link active" href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="tel:+2250022490118" class="nav-cta" style="background:transparent;color:var(--navy);border:1.5px solid var(--border2);border-radius:50px;font-size:13px;font-weight:600;padding:9px 18px;display:flex;align-items:center;gap:7px">📞 22 49 01 18</a>
+      <a href="contact.html" class="nav-cta-gold">📋 Soumettre un dossier</a>
+    </div>
+    <button class="nav-burger" onclick="openMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Hero -->
+<div id="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-inner">
+    <div class="page-hero-breadcrumb"><a href="index.html">Accueil</a> <span>›</span> <span>Contact</span></div>
+    <h1 class="page-hero-title">Contactez-nous</h1>
+    <p class="page-hero-sub">Déposez votre dossier ou posez-nous vos questions. Notre équipe vous répond sous 24h ouvrées.</p>
+  </div>
+</div>
+
+<!-- Contact principal -->
+<section class="section">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <!-- Formulaire -->
+      <div>
+        <div class="contact-card">
+          <h2 class="contact-card-title">Déposez votre dossier</h2>
+          <p class="contact-card-sub">Remplissez ce formulaire pour une première analyse gratuite de votre projet de financement.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Nom complet *</label>
+              <input class="form-input" id="c-name" required placeholder="Prénom et Nom">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Téléphone / WhatsApp *</label>
+              <input class="form-input" id="c-phone" required placeholder="+225 …">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Email</label>
+              <input class="form-input" id="c-email" type="email" placeholder="votre@email.com">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Nom de l'entreprise</label>
+              <input class="form-input" id="c-company" placeholder="Votre entreprise">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Type de financement</label>
+              <select class="form-input form-select" id="c-type">
+                <option>Crédit bancaire</option>
+                <option>Levée de fonds</option>
+                <option>Subvention / Appui</option>
+                <option>Garantie bancaire</option>
+                <option>Leasing / LOA</option>
+                <option>Étude financière</option>
+                <option>Conseil en gestion</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Montant recherché (FCFA)</label>
+              <input class="form-input" id="c-montant" placeholder="Ex : 50 000 000">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Secteur d'activité</label>
+            <select class="form-input form-select" id="c-secteur">
+              <option value="">— Choisir votre secteur —</option>
+              <option>BTP &amp; Immobilier</option>
+              <option>Agro-industrie</option>
+              <option>Transport &amp; Logistique</option>
+              <option>Commerce &amp; Distribution</option>
+              <option>Tech &amp; Innovation</option>
+              <option>Santé</option>
+              <option>Éducation</option>
+              <option>Énergie</option>
+              <option>Hôtellerie &amp; Tourisme</option>
+              <option>Industrie &amp; Manufacturing</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Décrivez votre projet *</label>
+            <textarea class="form-input form-textarea" id="c-msg" required
+              placeholder="Décrivez votre entreprise, votre projet, vos besoins en financement et tout élément utile à notre analyse préliminaire…"></textarea>
+          </div>
+
+          <!-- Checklist rapide -->
+          <div style="background:var(--bg2);border-radius:12px;padding:20px;margin-bottom:20px">
+            <p style="font-size:13px;font-weight:600;color:var(--navy);margin-bottom:12px">Documents que vous avez à disposition (cochez) :</p>
+            <div style="display:flex;flex-wrap:wrap;gap:10px">
+              <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text2);cursor:pointer">
+                <input type="checkbox" id="doc-bilan" style="accent-color:var(--navy)"> Bilans des 3 dernières années
+              </label>
+              <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text2);cursor:pointer">
+                <input type="checkbox" id="doc-bp" style="accent-color:var(--navy)"> Business plan
+              </label>
+              <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text2);cursor:pointer">
+                <input type="checkbox" id="doc-rccm" style="accent-color:var(--navy)"> RCCM / Statuts
+              </label>
+              <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text2);cursor:pointer">
+                <input type="checkbox" id="doc-none" style="accent-color:var(--navy)"> Aucun (nous vous aiderons)
+              </label>
+            </div>
+          </div>
+
+          <button type="button" class="form-submit" onclick="sendContact()">
+            <span>📩</span> <span>Envoyer via WhatsApp</span>
+          </button>
+          <p style="font-size:12px;color:var(--text3);text-align:center;margin-top:14px">
+            Votre message est transmis via WhatsApp à notre équipe. Réponse garantie sous 24h ouvrées. Confidentialité assurée.
+          </p>
+        </div>
+
+        <!-- Envoi email alternatif -->
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-top:20px;display:flex;align-items:center;gap:16px">
+          <span style="font-size:32px;flex-shrink:0">📧</span>
+          <div>
+            <div style="font-size:15px;font-weight:600;color:var(--navy);margin-bottom:4px">Préférez envoyer un email ?</div>
+            <a href="mailto:cefa.finance2018@gmail.com" style="font-size:14px;color:var(--blue);font-weight:500">cefa.finance2018@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Infos de contact -->
+      <div>
+        <h2 class="contact-info-title">Parlons de votre projet de financement</h2>
+        <p class="contact-info-desc">Notre équipe de consultants financiers expérimentés est disponible pour analyser votre dossier et vous proposer les meilleures solutions.</p>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div>
+            <div class="contact-item-label">Adresse</div>
+            <div class="contact-item-val">Cocody Riviera Bonoumin<br>Cité Presse, Immeuble Kane, 2ème étage<br>Abidjan, Côte d'Ivoire</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📞</div>
+          <div>
+            <div class="contact-item-label">Téléphone</div>
+            <div class="contact-item-val"><a href="tel:+2250022490118" style="color:var(--text)">+225 22 49 01 18</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📧</div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-val"><a href="mailto:cefa.finance2018@gmail.com" style="color:var(--blue)">cefa.finance2018@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">⏰</div>
+          <div>
+            <div class="contact-item-label">Horaires d'ouverture</div>
+            <div class="contact-item-val">Lundi – Vendredi : 8h00 – 18h00<br>Samedi : 9h00 – 13h00<br>Dimanche : Sur rendez-vous urgent</div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
+          <a href="tel:+2250022490118" class="btn-gold" style="font-size:14px;padding:14px 24px">📞 Appeler maintenant</a>
+          <a href="https://wa.me/2250022490118" target="_blank" class="btn-primary" style="background:#25D366;font-size:14px;padding:14px 24px">💬 WhatsApp</a>
+        </div>
+
+        <!-- Map placeholder -->
+        <div class="map-placeholder">
+          <span>📍</span>
+          <p>Cocody Riviera Bonoumin<br>Cité Presse, Immeuble Kane, 2ème étage<br>Abidjan, Côte d'Ivoire</p>
+        </div>
+
+        <!-- Process rapide -->
+        <div style="background:var(--bg2);border-radius:16px;padding:28px;margin-top:24px">
+          <h3 style="font-size:16px;font-weight:700;color:var(--navy);margin-bottom:16px">📋 Ce qui se passe après votre envoi</h3>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div style="width:28px;height:28px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#fff;flex-shrink:0">1</div>
+              <div style="font-size:14px;color:var(--text2)"><strong>Sous 24h :</strong> Un consultant vous rappelle pour qualifier votre demande</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px">
+              <div style="width:28px;height:28px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--navy);flex-shrink:0">2</div>
+              <div style="font-size:14px;color:var(--text2)"><strong>Étude préliminaire :</strong> Analyse gratuite de la faisabilité de votre projet</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px">
+              <div style="width:28px;height:28px;background:var(--blue);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#fff;flex-shrink:0">3</div>
+              <div style="font-size:14px;color:var(--text2)"><strong>Proposition :</strong> Présentation de notre stratégie de financement personnalisée</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-name">CEFA Finance</div>
+        <div class="footer-brand-sub">Cabinet d'Études Financières et d'Audit</div>
+        <p class="footer-brand-desc">Votre partenaire de confiance pour le financement des PME/PMI et grandes entreprises en Côte d'Ivoire.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html">Accueil</a>
+          <a href="services.html">Services</a>
+          <a href="a-propos.html">À Propos</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Nos services</h4>
+        <div class="footer-links">
+          <a href="services.html">Recherche de financement</a>
+          <a href="services.html">Études financières</a>
+          <a href="services.html">Levée de fonds</a>
+          <a href="services.html">Garantie bancaire</a>
+          <a href="services.html">Subventions PME</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><span>📍</span><span>Cocody Riviera Bonoumin,<br>Cité Presse, Immeuble Kane, 2ème étage</span></div>
+        <div class="footer-contact-item"><span>📞</span><a href="tel:+2250022490118">22 49 01 18</a></div>
+        <div class="footer-contact-item"><span>📧</span><a href="mailto:cefa.finance2018@gmail.com">cefa.finance2018@gmail.com</a></div>
+        <div class="footer-contact-item"><span>⏰</span><span>Lun–Ven : 8h–18h | Sam : 9h–13h</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CEFA Finance. Tous droits réservés. 🇨🇮 Abidjan, Côte d'Ivoire</span>
+      <span>Cabinet d'Études Financières et d'Audit</span>
+    </div>
+  </div>
+</footer>
+
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script src="js/app.js"></script>
+<script>
+function sendContact() {
+  const name    = document.getElementById('c-name')?.value.trim();
+  const phone   = document.getElementById('c-phone')?.value.trim();
+  const email   = document.getElementById('c-email')?.value.trim();
+  const company = document.getElementById('c-company')?.value.trim();
+  const type    = document.getElementById('c-type')?.value;
+  const montant = document.getElementById('c-montant')?.value.trim();
+  const secteur = document.getElementById('c-secteur')?.value;
+  const msg     = document.getElementById('c-msg')?.value.trim();
+
+  if (!name || !phone || !msg) {
+    if (typeof toast === 'function') toast('Veuillez remplir tous les champs obligatoires (*)', '⚠️');
+    return;
+  }
+
+  const docs = [];
+  if (document.getElementById('doc-bilan')?.checked) docs.push('Bilans comptables');
+  if (document.getElementById('doc-bp')?.checked)    docs.push('Business plan');
+  if (document.getElementById('doc-rccm')?.checked)  docs.push('RCCM / Statuts');
+  if (document.getElementById('doc-none')?.checked)  docs.push('Aucun document pour l\'instant');
+
+  const text = encodeURIComponent(
+    `Bonjour CEFA Finance 👋\n\n*📋 Nouvelle demande de financement depuis le site*\n\n` +
+    `👤 *Nom :* ${name}\n` +
+    `🏢 *Entreprise :* ${company || 'Non précisé'}\n` +
+    `📞 *Téléphone :* ${phone}\n` +
+    `📧 *Email :* ${email || 'Non précisé'}\n` +
+    `🏭 *Secteur :* ${secteur || 'Non précisé'}\n` +
+    `📋 *Type de financement :* ${type}\n` +
+    (montant ? `💰 *Montant recherché :* ${montant} FCFA\n` : '') +
+    (docs.length ? `\n📁 *Documents disponibles :* ${docs.join(', ')}\n` : '') +
+    `\n💬 *Description du projet :*\n${msg}`
+  );
+  window.open(`https://wa.me/2250022490118?text=${text}`, '_blank');
+  if (typeof toast === 'function') toast('Dossier envoyé ! Notre équipe vous contacte sous 24h. ✅');
+}
+</script>
+</body>
+</html>
